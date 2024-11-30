@@ -1,5 +1,5 @@
 ## Projekti eesmärk
-Meie projektiks oli luua Mõistekaartide veebileht, mis aitaks tundengil õppida. Leht võimaldab kasutajatel:
+Meie projektiks oli luua mõistekaartide veebileht, mis aitaks tudengil õppida. Leht võimaldab kasutajatel:
 
 * Luua ja sirvida _flashcarde_.
 * Teha teste, mis aitavad kinnistada teadmisi programmeerimise kohta.
