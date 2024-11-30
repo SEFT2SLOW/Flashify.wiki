@@ -1,7 +1,7 @@
 ## Projekti eesmärk
 Meie projektiks oli luua Mõistekaartide veebileht, mis aitaks tundengil õppida. Leht võimaldab kasutajatel:
 
-* Luua ja sirvida _flashcarde_, et õppida uusi teadmisi.
+* Luua ja sirvida _flashcarde_.
 * Teha teste, mis aitavad kinnistada teadmisi programmeerimise kohta.
 * Kasutada õpioskuste lehekülge, mis aitab planeerida õppimist.
 * Projekti eesmärk oli pakkuda kasutajasõbralikku ja visuaalselt atraktiivset veebilehte.
